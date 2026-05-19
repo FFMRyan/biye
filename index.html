@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>毕业季·青春嘉年华</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#ebe8e1",
+                        "surface-bright": "#ffffff",
+                        "on-surface": "#1c1c18",
+                        "secondary-fixed-dim": "#edc22e",
+                        "primary-fixed-dim": "#91cdff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#5a3a00",
+                        "on-primary-container": "#004469",
+                        "surface-container-highest": "#e5e2db",
+                        "on-secondary-container": "#705900",
+                        "outline-variant": "#bec7d2",
+                        "tertiary-fixed": "#ffddb1",
+                        "on-primary-fixed": "#001e31",
+                        "on-surface-variant": "#3f4851",
+                        "surface-variant": "#e5e2db",
+                        "outline": "#6f7882",
+                        "tertiary": "#815600",
+                        "inverse-on-surface": "#f3f0ea",
+                        "on-tertiary-fixed": "#291800",
+                        "primary": "#006496",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#ffe089",
+                        "on-primary-fixed-variant": "#004b72",
+                        "surface": "#ffffff",
+                        "surface-container": "#f8f9fa",
+                        "secondary": "#745c00",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#006496",
+                        "primary-container": "#47b5ff",
+                        "surface-container-low": "#ffffff",
+                        "inverse-surface": "#31312c",
+                        "background": "#ffffff",
+                        "primary-fixed": "#cce5ff",
+                        "on-background": "#1c1c18",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#241a00",
+                        "tertiary-container": "#e79f15",
+                        "surface-dim": "#f1f3f4",
+                        "secondary-container": "#fcd03d",
+                        "tertiary-fixed-dim": "#ffba48",
+                        "on-tertiary-fixed-variant": "#614000",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-error-container": "#93000a",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#91cdff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-gap-sm": "12px",
+                        "grid-gutter": "16px",
+                        "container-padding-mobile": "20px",
+                        "stack-gap-md": "24px",
+                        "container-padding-desktop": "40px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-sm": ["Plus Jakarta Sans"],
+                        "display-sm": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "display-sm": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["22px", {"lineHeight": "28px", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-white text-on-background min-h-screen pb-24">
+<main class="pt-5 px-container-padding-mobile">
+<!-- Visual Banner Carousel -->
+<section class="mt-4 mb-6">
+<div id="bannerCarousel" class="w-full aspect-[16/9] rounded-md overflow-hidden shadow-md relative">
+<div id="bannerTrack" class="flex h-full transition-transform duration-500 ease-out" style="width:300%;transform:translateX(0%)">
+<!-- Slide 1 -->
+<div class="w-1/3 h-full relative shrink-0">
+<img alt="Graduation Theme Banner" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZ56LL0ER66kNdyQFFGL7ZjeYTu31VTqNodaO05ZpF9ITHWzDF88IlAlr29GhRuSYtsRjwp2hAsK05WryJWJVas3Zp3WyU3Xs2-0NSsBqIIj9M4eBX_nFq633qXAe3FOrIWOmQ9gQDAs0R-A8T5vXE6U6T9AsaRNwf6PtQkyVb10lNQ1PF29AhIkSijjEjeSiOX8Jbkxwoz0nHtFUKjg9ou8Rvq5w_NzOIR5_YmhGqyRsHcg-GXNhYq1Vg8rd3ArBSZ1XgPpeLlahK"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<h2 class="text-white font-headline-lg-mobile">毕业快乐 · 开启新征程</h2>
+<p class="text-white/80 text-body-sm">Youthful Horizon Class of 2024</p>
+</div>
+</div>
+<!-- Slide 2 -->
+<div class="w-1/3 h-full relative shrink-0">
+<img alt="Memory Lane" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhydqaEQXyOslwEomWgpvPFimJugA3hwn25w5uuk-Mpatib4pU7NX0VJrtX9sAXCrOlhbgvxlFWtHvSZQTQq7LVzHvoGj81LetrF7jDEWAgugGJWqXqAIVWCuRZrV3aeiEp1yL2RMrgcjz10hC5FbpEdgQPf5LHKI4amCb7Mkl5YlUv7h9xxE-T9z8V7nJFPRc261QCR5CFJDlK8vB5BQfpP2XCDbskmTOjWURGZfJqbIyMcumTtapGepfHU9-mxEtwBoy8YRtfxbT"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<h2 class="text-white font-headline-lg-mobile">青春记忆 · 时光不散</h2>
+<p class="text-white/80 text-body-sm">Memory Lane · Youth Forever</p>
+</div>
+</div>
+<!-- Slide 3 -->
+<div class="w-1/3 h-full relative shrink-0">
+<img alt="Future Vision" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw6qKF4Pa3MwxI7uPyK_8H1Pbjh0QLst6YmfYLB41IHPVQGmLfHWxulXGnlcyK7_D_FneSc36hc1sdjx24g2hpMwNqaH4FPTJSGfCEncCQ6bEIpmCts-Pg-y3MKOvE4ZH0u-A_f6uOs0TP3r2UWNdbiXljI2cH2DKSxDvYx6Pq2Nk4-Ng0g69xdh1eOUGiG2qKYyUnhfbhVaLI8c7RgYgUrExPbZeUkJHC0TUQrR6FC2FrAuiYSy1LG5Fmbi_tbjRu8PoXK42j9e8B"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<h2 class="text-white font-headline-lg-mobile">未来可期 · 启航远方</h2>
+<p class="text-white/80 text-body-sm">Future Vision · Journey Ahead</p>
+</div>
+</div>
+</div>
+<!-- Dots -->
+<div id="bannerDots" class="absolute bottom-3 right-4 flex gap-1.5 z-10">
+<button data-idx="0" class="banner-dot w-1.5 h-1.5 rounded-full bg-white transition-all"></button>
+<button data-idx="1" class="banner-dot w-1.5 h-1.5 rounded-full bg-white/40 transition-all"></button>
+<button data-idx="2" class="banner-dot w-1.5 h-1.5 rounded-full bg-white/40 transition-all"></button>
+</div>
+</div>
+<script>
+(function(){
+  const track = document.getElementById('bannerTrack');
+  const dots = document.querySelectorAll('#bannerDots .banner-dot');
+  const total = dots.length;
+  let idx = 0;
+  let timer;
+  function go(i){
+    idx = (i + total) % total;
+    track.style.transform = 'translateX(-' + (idx * (100/total)) + '%)';
+    dots.forEach((d, n) => {
+      d.classList.toggle('bg-white', n === idx);
+      d.classList.toggle('bg-white/40', n !== idx);
+      d.classList.toggle('w-4', n === idx);
+      d.classList.toggle('w-1.5', n !== idx);
+    });
+  }
+  function start(){ timer = setInterval(() => go(idx + 1), 4000); }
+  function stop(){ clearInterval(timer); }
+  dots.forEach(d => d.addEventListener('click', () => { stop(); go(parseInt(d.dataset.idx)); start(); }));
+  const carousel = document.getElementById('bannerCarousel');
+  carousel.addEventListener('mouseenter', stop);
+  carousel.addEventListener('mouseleave', start);
+  // Touch swipe
+  let startX = 0, dx = 0;
+  carousel.addEventListener('touchstart', e => { stop(); startX = e.touches[0].clientX; }, {passive:true});
+  carousel.addEventListener('touchmove', e => { dx = e.touches[0].clientX - startX; }, {passive:true});
+  carousel.addEventListener('touchend', () => {
+    if (Math.abs(dx) > 40) go(idx + (dx < 0 ? 1 : -1));
+    dx = 0; start();
+  });
+  go(0); start();
+})();
+</script>
+</section>
+<!-- Hot Recommendations (热门推荐) -->
+<section class="mb-8">
+<div class="flex justify-between items-center mb-4">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">热门推荐</h2>
+</div>
+<div id="hotScroll" class="-mx-container-padding-mobile px-container-padding-mobile overflow-x-auto no-scrollbar cursor-grab active:cursor-grabbing">
+<div class="flex gap-3 snap-x snap-mandatory select-none">
+<!-- Card 1 City Explorer -->
+<div class="w-40 shrink-0 snap-start bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="City Explorer" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5CF6ZaOjVmLwWq7r93-l0DWWmwgAkhGO014wVl3T4zvoSoI4zULyWdVdLpqM4H-b1ruO031XWuJzHWNb1YsfvAchuZ1FvGvz71oCOoBsZVoIyST-VBFeUd-TgVayDEvN4uL_eyBy9P81gGFD2C1zP_HFSh1FZfQWA09NDYfnXTSxGGyL54_T62JQAGMmjcMQGNi2rtviMhYcLhyY2SkbVNZT5tfVbent68uodvGbYYmYkrWs6rGMmThoyyOgatfoGUxFtriNfNLXH"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">人生巅峰时刻</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">高光瞬间记录</p><div class="flex items-center justify-between text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[8px] text-on-primary-container font-bold">挞</div><span class="text-on-surface-variant font-medium">挞挞小姐姐</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">1.2w</span></div></div></div>
+</div>
+<!-- Card 2 Soul Connection -->
+<div class="w-40 shrink-0 snap-start bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Soul Connection" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARL-LtghdZOreDjTgbYGAWOzPQxbSqqnsYaO8iseaoCgsfTdGGlKAWg6hXaY_zd8n4taf9uRSaDvnDEZKSEIWaZwzhpujLKyF8vGMnbR8zOZde0AFq2JrT01fTJiYmUSj6JAUWEq_LuJwLrMrx1txQhj69AnVS-MwgewjmCp0MWcC8kwNrexqWnsPPX64X8V_M7bkct4eY2haV4V9VAYhcmQaCN5ViXnWB_Zo3KFzSoA_w_6Z0qaTTYHt0uw5uN6F0teSZ5_noIiAP"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">毕业不迷茫 · 人生下一站咨询节</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">大咖在线答疑</p><div class="flex items-center justify-between text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-secondary-container flex items-center justify-center text-[8px] text-on-secondary-container font-bold">测</div><span class="text-on-surface-variant font-medium">小测达人</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">8k</span></div></div></div>
+</div>
+<!-- Card 3 Future Me -->
+<div class="w-40 shrink-0 snap-start bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Social Distance" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARL-LtghdZOreDjTgbYGAWOzPQxbSqqnsYaO8iseaoCgsfTdGGlKAWg6hXaY_zd8n4taf9uRSaDvnDEZKSEIWaZwzhpujLKyF8vGMnbR8zOZde0AFq2JrT01fTJiYmUSj6JAUWEq_LuJwLrMrx1txQhj69AnVS-MwgewjmCp0MWcC8kwNrexqWnsPPX64X8V_M7bkct4eY2haV4V9VAYhcmQaCN5ViXnWB_Zo3KFzSoA_w_6Z0qaTTYHt0uw5uN6F0teSZ5_noIiAP"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">毕业社交距离分析器</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">看清你和朋友的圈层</p><div class="flex items-center justify-between text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-surface-container-highest flex items-center justify-center text-[8px] text-on-surface font-bold">校</div><span class="text-on-surface-variant font-medium">校友总会</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">2.1w</span></div></div></div>
+</div>
+<!-- Card 4 Memory Lane -->
+<div class="w-40 shrink-0 snap-start bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Memory Lane" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhydqaEQXyOslwEomWgpvPFimJugA3hwn25w5uuk-Mpatib4pU7NX0VJrtX9sAXCrOlhbgvxlFWtHvSZQTQq7LVzHvoGj81LetrF7jDEWAgugGJWqXqAIVWCuRZrV3aeiEp1yL2RMrgcjz10hC5FbpEdgQPf5LHKI4amCb7Mkl5YlUv7h9xxE-T9z8V7nJFPRc261QCR5CFJDlK8vB5BQfpP2XCDbskmTOjWURGZfJqbIyMcumTtapGepfHU9-mxEtwBoy8YRtfxbT"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">毕业失联概率计算器</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">同学缘分倒计时</p><div class="flex items-center justify-between text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[8px] text-on-primary-container font-bold">记</div><span class="text-on-surface-variant font-medium">校园记录者</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">5.4k</span></div></div></div>
+</div>
+<!-- Card 5 Dream Job -->
+<div class="w-40 shrink-0 snap-start bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Parallel Universe" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw6qKF4Pa3MwxI7uPyK_8H1Pbjh0QLst6YmfYLB41IHPVQGmLfHWxulXGnlcyK7_D_FneSc36hc1sdjx24g2hpMwNqaH4FPTJSGfCEncCQ6bEIpmCts-Pg-y3MKOvE4ZH0u-A_f6uOs0TP3r2UWNdbiXljI2cH2DKSxDvYx6Pq2Nk4-Ng0g69xdh1eOUGiG2qKYyUnhfbhVaLI8c7RgYgUrExPbZeUkJHC0TUQrR6FC2FrAuiYSy1LG5Fmbi_tbjRu8PoXK42j9e8B"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">平行宇宙工资条</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">另一个你赚多少</p><div class="flex items-center justify-between text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container/20 flex items-center justify-center text-[8px] text-primary font-bold">招</div><span class="text-on-surface-variant font-medium">校招办</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">3.6w</span></div></div></div>
+</div>
+<!-- Card 6 Time Capsule -->
+<div class="w-40 shrink-0 snap-start bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Life Rhythm" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5CF6ZaOjVmLwWq7r93-l0DWWmwgAkhGO014wVl3T4zvoSoI4zULyWdVdLpqM4H-b1ruO031XWuJzHWNb1YsfvAchuZ1FvGvz71oCOoBsZVoIyST-VBFeUd-TgVayDEvN4uL_eyBy9P81gGFD2C1zP_HFSh1FZfQWA09NDYfnXTSxGGyL54_T62JQAGMmjcMQGNi2rtviMhYcLhyY2SkbVNZT5tfVbent68uodvGbYYmYkrWs6rGMmThoyyOgatfoGUxFtriNfNLXH"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">人生节奏说明书</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">找到你的最佳速度</p><div class="flex items-center justify-between text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[8px] text-on-primary-container font-bold italic">AI</div><span class="text-on-surface-variant font-medium">AI创作者</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">9.5k</span></div></div></div>
+</div>
+<!-- Card 7 Campus Story -->
+<div class="w-40 shrink-0 snap-start bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Campus Story" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhydqaEQXyOslwEomWgpvPFimJugA3hwn25w5uuk-Mpatib4pU7NX0VJrtX9sAXCrOlhbgvxlFWtHvSZQTQq7LVzHvoGj81LetrF7jDEWAgugGJWqXqAIVWCuRZrV3aeiEp1yL2RMrgcjz10hC5FbpEdgQPf5LHKI4amCb7Mkl5YlUv7h9xxE-T9z8V7nJFPRc261QCR5CFJDlK8vB5BQfpP2XCDbskmTOjWURGZfJqbIyMcumTtapGepfHU9-mxEtwBoy8YRtfxbT"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">开局走出象牙塔</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">真实世界生存任务</p><div class="flex items-center justify-between text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[8px] text-on-primary-container font-bold">记</div><span class="text-on-surface-variant font-medium">校园记录者</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">4.7k</span></div></div></div>
+</div>
+<!-- Card 8 Career Match -->
+<div class="w-40 shrink-0 snap-start bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Career Match" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARL-LtghdZOreDjTgbYGAWOzPQxbSqqnsYaO8iseaoCgsfTdGGlKAWg6hXaY_zd8n4taf9uRSaDvnDEZKSEIWaZwzhpujLKyF8vGMnbR8zOZde0AFq2JrT01fTJiYmUSj6JAUWEq_LuJwLrMrx1txQhj69AnVS-MwgewjmCp0MWcC8kwNrexqWnsPPX64X8V_M7bkct4eY2haV4V9VAYhcmQaCN5ViXnWB_Zo3KFzSoA_w_6Z0qaTTYHt0uw5uN6F0teSZ5_noIiAP"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">毕业季分手预测仪</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">异地恋胜率测算</p><div class="flex items-center justify-between text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-secondary-container flex items-center justify-center text-[8px] text-on-secondary-container font-bold">研</div><span class="text-on-surface-variant font-medium">学姐小陈</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">6.3w</span></div></div></div>
+</div>
+<!-- Card 9 Alumni Map -->
+<div class="w-40 shrink-0 snap-start bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Alumni Map" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5CF6ZaOjVmLwWq7r93-l0DWWmwgAkhGO014wVl3T4zvoSoI4zULyWdVdLpqM4H-b1ruO031XWuJzHWNb1YsfvAchuZ1FvGvz71oCOoBsZVoIyST-VBFeUd-TgVayDEvN4uL_eyBy9P81gGFD2C1zP_HFSh1FZfQWA09NDYfnXTSxGGyL54_T62JQAGMmjcMQGNi2rtviMhYcLhyY2SkbVNZT5tfVbent68uodvGbYYmYkrWs6rGMmThoyyOgatfoGUxFtriNfNLXH"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">Alumni Map</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">校友足迹地图</p><div class="flex items-center justify-between text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-surface-container-highest flex items-center justify-center text-[8px] text-on-surface font-bold">校</div><span class="text-on-surface-variant font-medium">校友总会</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">2.9w</span></div></div></div>
+</div>
+<!-- Card 10 Confession -->
+<div class="w-40 shrink-0 snap-start bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Confession" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARL-LtghdZOreDjTgbYGAWOzPQxbSqqnsYaO8iseaoCgsfTdGGlKAWg6hXaY_zd8n4taf9uRSaDvnDEZKSEIWaZwzhpujLKyF8vGMnbR8zOZde0AFq2JrT01fTJiYmUSj6JAUWEq_LuJwLrMrx1txQhj69AnVS-MwgewjmCp0MWcC8kwNrexqWnsPPX64X8V_M7bkct4eY2haV4V9VAYhcmQaCN5ViXnWB_Zo3KFzSoA_w_6Z0qaTTYHt0uw5uN6F0teSZ5_noIiAP"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">Confession</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">毕业季表白季</p><div class="flex items-center justify-between text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-secondary-container/20 flex items-center justify-center text-[8px] text-secondary font-bold">团</div><span class="text-on-surface-variant font-medium">校团委</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">5.1w</span></div></div></div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+  const el = document.getElementById('hotScroll');
+  let down = false, startX = 0, startScroll = 0, moved = false;
+  el.addEventListener('mousedown', e => { down = true; moved = false; startX = e.pageX; startScroll = el.scrollLeft; });
+  el.addEventListener('mousemove', e => {
+    if (!down) return;
+    const dx = e.pageX - startX;
+    if (Math.abs(dx) > 4) moved = true;
+    el.scrollLeft = startScroll - dx;
+  });
+  const end = () => { down = false; };
+  el.addEventListener('mouseup', end);
+  el.addEventListener('mouseleave', end);
+  el.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+  el.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { el.scrollLeft += e.deltaY; e.preventDefault(); }
+  }, {passive:false});
+})();
+</script>
+</section>
+<!-- Categorized Feed Section -->
+<section class="mb-12">
+<!-- Horizontal Tab Bar -->
+<div id="feedTabs" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md flex gap-6 overflow-x-auto no-scrollbar border-b border-surface-variant/30 mb-6">
+<button data-cat="all" class="feed-tab pb-3 px-2 font-title-md text-title-md text-primary relative whitespace-nowrap">
+                    全部
+                    <div class="tab-underline absolute bottom-0 left-0 w-full h-0.5 bg-primary rounded-full"></div>
+</button>
+<button data-cat="guide" class="feed-tab pb-3 px-2 font-title-md text-title-md text-on-surface-variant whitespace-nowrap relative">人生进阶</button>
+<button data-cat="emotion" class="feed-tab pb-3 px-2 font-title-md text-title-md text-on-surface-variant whitespace-nowrap relative">未来情感</button>
+<button data-cat="career" class="feed-tab pb-3 px-2 font-title-md text-title-md text-on-surface-variant whitespace-nowrap relative">职业规划</button>
+<button data-cat="city" class="feed-tab pb-3 px-2 font-title-md text-title-md text-on-surface-variant whitespace-nowrap relative">适合城市</button>
+</div>
+<!-- Two-column Feed -->
+<div id="feedGrid" class="grid grid-cols-2 gap-3">
+<!-- Card 1 -->
+<div data-cat="career" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full">
+<img alt="Career Path" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5CF6ZaOjVmLwWq7r93-l0DWWmwgAkhGO014wVl3T4zvoSoI4zULyWdVdLpqM4H-b1ruO031XWuJzHWNb1YsfvAchuZ1FvGvz71oCOoBsZVoIyST-VBFeUd-TgVayDEvN4uL_eyBy9P81gGFD2C1zP_HFSh1FZfQWA09NDYfnXTSxGGyL54_T62JQAGMmjcMQGNi2rtviMhYcLhyY2SkbVNZT5tfVbent68uodvGbYYmYkrWs6rGMmThoyyOgatfoGUxFtriNfNLXH"/>
+</div>
+<div class="p-3">
+<h3 class="font-title-md text-title-md text-on-surface truncate">职场进阶指南</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">面试模拟必备手册</p>
+<div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container/20 flex items-center justify-center text-[8px] text-primary font-bold">招</div><span class="text-on-surface-variant font-medium">校招办</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">4.2w</span></div></div></div>
+</div>
+<!-- Card 2 -->
+<div data-cat="emotion" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full">
+<img alt="Emotional Connections" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARL-LtghdZOreDjTgbYGAWOzPQxbSqqnsYaO8iseaoCgsfTdGGlKAWg6hXaY_zd8n4taf9uRSaDvnDEZKSEIWaZwzhpujLKyF8vGMnbR8zOZde0AFq2JrT01fTJiYmUSj6JAUWEq_LuJwLrMrx1txQhj69AnVS-MwgewjmCp0MWcC8kwNrexqWnsPPX64X8V_M7bkct4eY2haV4V9VAYhcmQaCN5ViXnWB_Zo3KFzSoA_w_6Z0qaTTYHt0uw5uN6F0teSZ5_noIiAP"/>
+</div>
+<div class="p-3">
+<h3 class="font-title-md text-title-md text-on-surface truncate">情感羁绊测试</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">致室友的悄悄话</p>
+<div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-secondary-container/20 flex items-center justify-center text-[8px] text-secondary font-bold">团</div><span class="text-on-surface-variant font-medium">校团委</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">2.5w</span></div></div></div>
+</div>
+<!-- Card 3 -->
+<div data-cat="city" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full">
+<img alt="Future Vision" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw6qKF4Pa3MwxI7uPyK_8H1Pbjh0QLst6YmfYLB41IHPVQGmLfHWxulXGnlcyK7_D_FneSc36hc1sdjx24g2hpMwNqaH4FPTJSGfCEncCQ6bEIpmCts-Pg-y3MKOvE4ZH0u-A_f6uOs0TP3r2UWNdbiXljI2cH2DKSxDvYx6Pq2Nk4-Ng0g69xdh1eOUGiG2qKYyUnhfbhVaLI8c7RgYgUrExPbZeUkJHC0TUQrR6FC2FrAuiYSy1LG5Fmbi_tbjRu8PoXK42j9e8B"/>
+</div>
+<div class="p-3">
+<h3 class="font-title-md text-title-md text-on-surface truncate">未来预见空间</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">看见未来的成就</p>
+<div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[8px] text-on-primary-container font-bold italic">AI</div><span class="text-on-surface-variant font-medium">AI创作者</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">1.8w</span></div></div></div>
+</div>
+<!-- Card 4 -->
+<div data-cat="guide" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Resume" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5CF6ZaOjVmLwWq7r93-l0DWWmwgAkhGO014wVl3T4zvoSoI4zULyWdVdLpqM4H-b1ruO031XWuJzHWNb1YsfvAchuZ1FvGvz71oCOoBsZVoIyST-VBFeUd-TgVayDEvN4uL_eyBy9P81gGFD2C1zP_HFSh1FZfQWA09NDYfnXTSxGGyL54_T62JQAGMmjcMQGNi2rtviMhYcLhyY2SkbVNZT5tfVbent68uodvGbYYmYkrWs6rGMmThoyyOgatfoGUxFtriNfNLXH"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">简历优化训练营</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">7天打造高分简历</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container/20 flex items-center justify-center text-[8px] text-primary font-bold">招</div><span class="text-on-surface-variant font-medium">校招办</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">3.1w</span></div></div></div>
+</div>
+<!-- Card 5 -->
+<div data-cat="city" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="City Compare" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw6qKF4Pa3MwxI7uPyK_8H1Pbjh0QLst6YmfYLB41IHPVQGmLfHWxulXGnlcyK7_D_FneSc36hc1sdjx24g2hpMwNqaH4FPTJSGfCEncCQ6bEIpmCts-Pg-y3MKOvE4ZH0u-A_f6uOs0TP3r2UWNdbiXljI2cH2DKSxDvYx6Pq2Nk4-Ng0g69xdh1eOUGiG2qKYyUnhfbhVaLI8c7RgYgUrExPbZeUkJHC0TUQrR6FC2FrAuiYSy1LG5Fmbi_tbjRu8PoXK42j9e8B"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">城市生活成本对比</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">一线 vs 新一线</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[8px] text-on-primary-container font-bold italic">AI</div><span class="text-on-surface-variant font-medium">AI创作者</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">6.8k</span></div></div></div>
+</div>
+<!-- Card 6 -->
+<div data-cat="emotion" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Confession Wall" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARL-LtghdZOreDjTgbYGAWOzPQxbSqqnsYaO8iseaoCgsfTdGGlKAWg6hXaY_zd8n4taf9uRSaDvnDEZKSEIWaZwzhpujLKyF8vGMnbR8zOZde0AFq2JrT01fTJiYmUSj6JAUWEq_LuJwLrMrx1txQhj69AnVS-MwgewjmCp0MWcC8kwNrexqWnsPPX64X8V_M7bkct4eY2haV4V9VAYhcmQaCN5ViXnWB_Zo3KFzSoA_w_6Z0qaTTYHt0uw5uN6F0teSZ5_noIiAP"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">毕业季表白墙</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">说出未说出口的话</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-secondary-container/20 flex items-center justify-center text-[8px] text-secondary font-bold">团</div><span class="text-on-surface-variant font-medium">校团委</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">4.5w</span></div></div></div>
+</div>
+<!-- Card 7 -->
+<div data-cat="city" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Tier City" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5CF6ZaOjVmLwWq7r93-l0DWWmwgAkhGO014wVl3T4zvoSoI4zULyWdVdLpqM4H-b1ruO031XWuJzHWNb1YsfvAchuZ1FvGvz71oCOoBsZVoIyST-VBFeUd-TgVayDEvN4uL_eyBy9P81gGFD2C1zP_HFSh1FZfQWA09NDYfnXTSxGGyL54_T62JQAGMmjcMQGNi2rtviMhYcLhyY2SkbVNZT5tfVbent68uodvGbYYmYkrWs6rGMmThoyyOgatfoGUxFtriNfNLXH"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">一线 vs 新一线</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">毕业去哪儿不纠结</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-secondary-container flex items-center justify-center text-[8px] text-on-secondary-container font-bold">研</div><span class="text-on-surface-variant font-medium">学姐小陈</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">9.2k</span></div></div></div>
+</div>
+<!-- Card 8 -->
+<div data-cat="guide" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Coder Interview" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhydqaEQXyOslwEomWgpvPFimJugA3hwn25w5uuk-Mpatib4pU7NX0VJrtX9sAXCrOlhbgvxlFWtHvSZQTQq7LVzHvoGj81LetrF7jDEWAgugGJWqXqAIVWCuRZrV3aeiEp1yL2RMrgcjz10hC5FbpEdgQPf5LHKI4amCb7Mkl5YlUv7h9xxE-T9z8V7nJFPRc261QCR5CFJDlK8vB5BQfpP2XCDbskmTOjWURGZfJqbIyMcumTtapGepfHU9-mxEtwBoy8YRtfxbT"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">程序员面试100题</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">大厂高频考点合集</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container/20 flex items-center justify-center text-[8px] text-primary font-bold">招</div><span class="text-on-surface-variant font-medium">校招办</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">2.8w</span></div></div></div>
+</div>
+<!-- Card 9 -->
+<div data-cat="guide" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Long Distance" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARL-LtghdZOreDjTgbYGAWOzPQxbSqqnsYaO8iseaoCgsfTdGGlKAWg6hXaY_zd8n4taf9uRSaDvnDEZKSEIWaZwzhpujLKyF8vGMnbR8zOZde0AFq2JrT01fTJiYmUSj6JAUWEq_LuJwLrMrx1txQhj69AnVS-MwgewjmCp0MWcC8kwNrexqWnsPPX64X8V_M7bkct4eY2haV4V9VAYhcmQaCN5ViXnWB_Zo3KFzSoA_w_6Z0qaTTYHt0uw5uN6F0teSZ5_noIiAP"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">异地恋生存指南</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">距离不是终点</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-secondary-container/20 flex items-center justify-center text-[8px] text-secondary font-bold">团</div><span class="text-on-surface-variant font-medium">校团委</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">1.5w</span></div></div></div>
+</div>
+<!-- Card 10 -->
+<div data-cat="city" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Beijing" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw6qKF4Pa3MwxI7uPyK_8H1Pbjh0QLst6YmfYLB41IHPVQGmLfHWxulXGnlcyK7_D_FneSc36hc1sdjx24g2hpMwNqaH4FPTJSGfCEncCQ6bEIpmCts-Pg-y3MKOvE4ZH0u-A_f6uOs0TP3r2UWNdbiXljI2cH2DKSxDvYx6Pq2Nk4-Ng0g69xdh1eOUGiG2qKYyUnhfbhVaLI8c7RgYgUrExPbZeUkJHC0TUQrR6FC2FrAuiYSy1LG5Fmbi_tbjRu8PoXK42j9e8B"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">北漂第一年</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">租房通勤生存录</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-surface-container-highest flex items-center justify-center text-[8px] text-on-surface font-bold">校</div><span class="text-on-surface-variant font-medium">校友总会</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">7.3k</span></div></div></div>
+</div>
+<!-- Card 11 -->
+<div data-cat="career" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="First Job" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5CF6ZaOjVmLwWq7r93-l0DWWmwgAkhGO014wVl3T4zvoSoI4zULyWdVdLpqM4H-b1ruO031XWuJzHWNb1YsfvAchuZ1FvGvz71oCOoBsZVoIyST-VBFeUd-TgVayDEvN4uL_eyBy9P81gGFD2C1zP_HFSh1FZfQWA09NDYfnXTSxGGyL54_T62JQAGMmjcMQGNi2rtviMhYcLhyY2SkbVNZT5tfVbent68uodvGbYYmYkrWs6rGMmThoyyOgatfoGUxFtriNfNLXH"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">第一份工作怎么选</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">offer 该选谁</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[8px] text-on-primary-container font-bold italic">AI</div><span class="text-on-surface-variant font-medium">AI创作者</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">5.1w</span></div></div></div>
+</div>
+<!-- Card 12 -->
+<div data-cat="emotion" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Roommate" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhydqaEQXyOslwEomWgpvPFimJugA3hwn25w5uuk-Mpatib4pU7NX0VJrtX9sAXCrOlhbgvxlFWtHvSZQTQq7LVzHvoGj81LetrF7jDEWAgugGJWqXqAIVWCuRZrV3aeiEp1yL2RMrgcjz10hC5FbpEdgQPf5LHKI4amCb7Mkl5YlUv7h9xxE-T9z8V7nJFPRc261QCR5CFJDlK8vB5BQfpP2XCDbskmTOjWURGZfJqbIyMcumTtapGepfHU9-mxEtwBoy8YRtfxbT"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">室友情感修复</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">毕业不散的友谊</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[8px] text-on-primary-container font-bold">记</div><span class="text-on-surface-variant font-medium">校园记录者</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">3.2k</span></div></div></div>
+</div>
+<!-- Card 13 -->
+<div data-cat="city" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Hangzhou" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARL-LtghdZOreDjTgbYGAWOzPQxbSqqnsYaO8iseaoCgsfTdGGlKAWg6hXaY_zd8n4taf9uRSaDvnDEZKSEIWaZwzhpujLKyF8vGMnbR8zOZde0AFq2JrT01fTJiYmUSj6JAUWEq_LuJwLrMrx1txQhj69AnVS-MwgewjmCp0MWcC8kwNrexqWnsPPX64X8V_M7bkct4eY2haV4V9VAYhcmQaCN5ViXnWB_Zo3KFzSoA_w_6Z0qaTTYHt0uw5uN6F0teSZ5_noIiAP"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">杭州数字游民</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">远程办公新方式</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[8px] text-on-primary-container font-bold italic">AI</div><span class="text-on-surface-variant font-medium">AI创作者</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">4.6k</span></div></div></div>
+</div>
+<!-- Card 14 -->
+<div data-cat="career" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="SOE vs Private" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw6qKF4Pa3MwxI7uPyK_8H1Pbjh0QLst6YmfYLB41IHPVQGmLfHWxulXGnlcyK7_D_FneSc36hc1sdjx24g2hpMwNqaH4FPTJSGfCEncCQ6bEIpmCts-Pg-y3MKOvE4ZH0u-A_f6uOs0TP3r2UWNdbiXljI2cH2DKSxDvYx6Pq2Nk4-Ng0g69xdh1eOUGiG2qKYyUnhfbhVaLI8c7RgYgUrExPbZeUkJHC0TUQrR6FC2FrAuiYSy1LG5Fmbi_tbjRu8PoXK42j9e8B"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">国企 vs 私企</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">真实利弊全分析</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container/20 flex items-center justify-center text-[8px] text-primary font-bold">招</div><span class="text-on-surface-variant font-medium">校招办</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">8.9k</span></div></div></div>
+</div>
+<!-- Card 15 -->
+<div data-cat="emotion" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Letter" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhydqaEQXyOslwEomWgpvPFimJugA3hwn25w5uuk-Mpatib4pU7NX0VJrtX9sAXCrOlhbgvxlFWtHvSZQTQq7LVzHvoGj81LetrF7jDEWAgugGJWqXqAIVWCuRZrV3aeiEp1yL2RMrgcjz10hC5FbpEdgQPf5LHKI4amCb7Mkl5YlUv7h9xxE-T9z8V7nJFPRc261QCR5CFJDlK8vB5BQfpP2XCDbskmTOjWURGZfJqbIyMcumTtapGepfHU9-mxEtwBoy8YRtfxbT"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">给十年前的自己</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">时光信箱开启</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-surface-container-highest flex items-center justify-center text-[8px] text-on-surface font-bold">校</div><span class="text-on-surface-variant font-medium">校友总会</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">6.2w</span></div></div></div>
+</div>
+<!-- Card 16 -->
+<div data-cat="city" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Chengdu" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5CF6ZaOjVmLwWq7r93-l0DWWmwgAkhGO014wVl3T4zvoSoI4zULyWdVdLpqM4H-b1ruO031XWuJzHWNb1YsfvAchuZ1FvGvz71oCOoBsZVoIyST-VBFeUd-TgVayDEvN4uL_eyBy9P81gGFD2C1zP_HFSh1FZfQWA09NDYfnXTSxGGyL54_T62JQAGMmjcMQGNi2rtviMhYcLhyY2SkbVNZT5tfVbent68uodvGbYYmYkrWs6rGMmThoyyOgatfoGUxFtriNfNLXH"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">成都生活美学</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">慢节奏的烟火气</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-secondary-container flex items-center justify-center text-[8px] text-on-secondary-container font-bold">研</div><span class="text-on-surface-variant font-medium">学姐小陈</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">2.4w</span></div></div></div>
+</div>
+<!-- Card 17 -->
+<div data-cat="guide" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Tech Winter" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARL-LtghdZOreDjTgbYGAWOzPQxbSqqnsYaO8iseaoCgsfTdGGlKAWg6hXaY_zd8n4taf9uRSaDvnDEZKSEIWaZwzhpujLKyF8vGMnbR8zOZde0AFq2JrT01fTJiYmUSj6JAUWEq_LuJwLrMrx1txQhj69AnVS-MwgewjmCp0MWcC8kwNrexqWnsPPX64X8V_M7bkct4eY2haV4V9VAYhcmQaCN5ViXnWB_Zo3KFzSoA_w_6Z0qaTTYHt0uw5uN6F0teSZ5_noIiAP"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">互联网寒冬求生</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">裁员潮下的应届生</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container/20 flex items-center justify-center text-[8px] text-primary font-bold">招</div><span class="text-on-surface-variant font-medium">校招办</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">5.5w</span></div></div></div>
+</div>
+<!-- Card 18 -->
+<div data-cat="emotion" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Secret Crush" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw6qKF4Pa3MwxI7uPyK_8H1Pbjh0QLst6YmfYLB41IHPVQGmLfHWxulXGnlcyK7_D_FneSc36hc1sdjx24g2hpMwNqaH4FPTJSGfCEncCQ6bEIpmCts-Pg-y3MKOvE4ZH0u-A_f6uOs0TP3r2UWNdbiXljI2cH2DKSxDvYx6Pq2Nk4-Ng0g69xdh1eOUGiG2qKYyUnhfbhVaLI8c7RgYgUrExPbZeUkJHC0TUQrR6FC2FrAuiYSy1LG5Fmbi_tbjRu8PoXK42j9e8B"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">暗恋档案</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">那些不为人知的心事</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-secondary-container/20 flex items-center justify-center text-[8px] text-secondary font-bold">团</div><span class="text-on-surface-variant font-medium">校团委</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">9.8k</span></div></div></div>
+</div>
+<!-- Card 19 -->
+<div data-cat="city" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Shanghai" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhydqaEQXyOslwEomWgpvPFimJugA3hwn25w5uuk-Mpatib4pU7NX0VJrtX9sAXCrOlhbgvxlFWtHvSZQTQq7LVzHvoGj81LetrF7jDEWAgugGJWqXqAIVWCuRZrV3aeiEp1yL2RMrgcjz10hC5FbpEdgQPf5LHKI4amCb7Mkl5YlUv7h9xxE-T9z8V7nJFPRc261QCR5CFJDlK8vB5BQfpP2XCDbskmTOjWURGZfJqbIyMcumTtapGepfHU9-mxEtwBoy8YRtfxbT"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">上海打拼故事</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">魔都生存录</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-surface-container-highest flex items-center justify-center text-[8px] text-on-surface font-bold">校</div><span class="text-on-surface-variant font-medium">校友总会</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">3.8k</span></div></div></div>
+</div>
+<!-- Card 20 -->
+<div data-cat="career" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Salary Calc" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5CF6ZaOjVmLwWq7r93-l0DWWmwgAkhGO014wVl3T4zvoSoI4zULyWdVdLpqM4H-b1ruO031XWuJzHWNb1YsfvAchuZ1FvGvz71oCOoBsZVoIyST-VBFeUd-TgVayDEvN4uL_eyBy9P81gGFD2C1zP_HFSh1FZfQWA09NDYfnXTSxGGyL54_T62JQAGMmjcMQGNi2rtviMhYcLhyY2SkbVNZT5tfVbent68uodvGbYYmYkrWs6rGMmThoyyOgatfoGUxFtriNfNLXH"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">应届生薪资测算</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">行业 城市 岗位三维比</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[8px] text-on-primary-container font-bold italic">AI</div><span class="text-on-surface-variant font-medium">AI创作者</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">7.6w</span></div></div></div>
+</div>
+<!-- Card 21 -->
+<div data-cat="emotion" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Last Dinner" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARL-LtghdZOreDjTgbYGAWOzPQxbSqqnsYaO8iseaoCgsfTdGGlKAWg6hXaY_zd8n4taf9uRSaDvnDEZKSEIWaZwzhpujLKyF8vGMnbR8zOZde0AFq2JrT01fTJiYmUSj6JAUWEq_LuJwLrMrx1txQhj69AnVS-MwgewjmCp0MWcC8kwNrexqWnsPPX64X8V_M7bkct4eY2haV4V9VAYhcmQaCN5ViXnWB_Zo3KFzSoA_w_6Z0qaTTYHt0uw5uN6F0teSZ5_noIiAP"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">毕业季最后晚餐</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">散伙饭最催泪话题</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-[8px] text-on-primary-container font-bold">记</div><span class="text-on-surface-variant font-medium">校园记录者</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">1.9w</span></div></div></div>
+</div>
+<!-- Card 22 -->
+<div data-cat="guide" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Study Abroad" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw6qKF4Pa3MwxI7uPyK_8H1Pbjh0QLst6YmfYLB41IHPVQGmLfHWxulXGnlcyK7_D_FneSc36hc1sdjx24g2hpMwNqaH4FPTJSGfCEncCQ6bEIpmCts-Pg-y3MKOvE4ZH0u-A_f6uOs0TP3r2UWNdbiXljI2cH2DKSxDvYx6Pq2Nk4-Ng0g69xdh1eOUGiG2qKYyUnhfbhVaLI8c7RgYgUrExPbZeUkJHC0TUQrR6FC2FrAuiYSy1LG5Fmbi_tbjRu8PoXK42j9e8B"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">海外留学规划</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">从选校到签证全攻略</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-secondary-container flex items-center justify-center text-[8px] text-on-secondary-container font-bold">研</div><span class="text-on-surface-variant font-medium">学姐小陈</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">4.3k</span></div></div></div>
+</div>
+<!-- Card 23 -->
+<div data-cat="city" class="feed-card bg-white rounded-md overflow-hidden shadow-md active:scale-[0.98] transition-transform border border-surface-variant/40">
+<div class="aspect-square w-full"><img alt="Hometown" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhydqaEQXyOslwEomWgpvPFimJugA3hwn25w5uuk-Mpatib4pU7NX0VJrtX9sAXCrOlhbgvxlFWtHvSZQTQq7LVzHvoGj81LetrF7jDEWAgugGJWqXqAIVWCuRZrV3aeiEp1yL2RMrgcjz10hC5FbpEdgQPf5LHKI4amCb7Mkl5YlUv7h9xxE-T9z8V7nJFPRc261QCR5CFJDlK8vB5BQfpP2XCDbskmTOjWURGZfJqbIyMcumTtapGepfHU9-mxEtwBoy8YRtfxbT"/></div>
+<div class="p-3"><h3 class="font-title-md text-title-md text-on-surface truncate">回家乡 vs 留大城市</h3><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">人生十字路口</p><div class="flex items-center justify-between mb-3 text-[10px]"><div class="flex items-center gap-1.5"><div class="w-4 h-4 rounded-full bg-secondary-container/20 flex items-center justify-center text-[8px] text-secondary font-bold">团</div><span class="text-on-surface-variant font-medium">校团委</span></div><div class="flex items-center text-tertiary gap-0.5"><span class="material-symbols-outlined text-[12px]" style='font-variation-settings: "FILL" 1;'>local_fire_department</span><span class="">5.7w</span></div></div></div>
+</div>
+</div>
+</section>
+<script>
+(function(){
+  const tabs = document.querySelectorAll('#feedTabs .feed-tab');
+  const cards = document.querySelectorAll('#feedGrid .feed-card');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const cat = tab.dataset.cat;
+      tabs.forEach(t => {
+        const active = t === tab;
+        t.classList.toggle('text-primary', active);
+        t.classList.toggle('text-on-surface-variant', !active);
+        const existing = t.querySelector('.tab-underline');
+        if (active && !existing) {
+          const u = document.createElement('div');
+          u.className = 'tab-underline absolute bottom-0 left-0 w-full h-0.5 bg-primary rounded-full';
+          t.appendChild(u);
+        } else if (!active && existing) {
+          existing.remove();
+        }
+      });
+      cards.forEach(c => {
+        c.style.display = (cat === 'all' || c.dataset.cat === cat) ? '' : 'none';
+      });
+    });
+  });
+})();
+</script>
+</main>
+</body></html>
